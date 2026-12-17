@@ -1,8 +1,12 @@
 # PawSignal — PetFinder.my AI Fur Good
 
+![PawSignal Hero Overview](docs/cover_image.png)
+
 > **Browser-Native Multi-Modal Cat & Dog Mood Decoder & Digital Fundraising System**  
 > **Live Demo (Zero-Cost Static Host):** https://giantaxewhy.github.io/pawsignal-petfinder-ai-fur-good/  
-> **Master Kaggle Notebook (End-to-End Offline Reproducible):** https://www.kaggle.com/code/giantaxebao/pawsignal-master-petfinder-ai-fur-good  
+> **Master Kaggle Notebook (End-to-End Offline Reproducible, `COMPLETE`):** https://www.kaggle.com/code/giantaxebao/pawsignal-master-petfinder-ai-fur-good  
+> **Narrated HD Demo Video (2m44s, 1080p):** [`docs/pawsignal_demo_video.mp4`](docs/pawsignal_demo_video.mp4)  
+> **Final Kaggle Writeup (1,397 words ≤ 1,500):** [`docs/WRITEUP_DRAFT.md`](docs/WRITEUP_DRAFT.md)  
 > **Competition:** [PetFinder.my - AI Fur Good (Kaggle)](https://www.kaggle.com/competitions/petfinder-ai-fur-good)  
 > **Target Tracks:** Main Track (\$20k/\$10k/\$5k) + Budget Deployment (\$5k) + Community Engagement (\$5k) + Premium Feature (\$5k)
 
