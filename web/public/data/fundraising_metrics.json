@@ -1,0 +1,159 @@
+{
+  "shelter_urgency": {
+    "n_profiles": 14993,
+    "unique_rescuers": 5595,
+    "positive_rate": 0.3019,
+    "roc_auc": 0.7721,
+    "pr_auc": 0.6417,
+    "top_features": [
+      {
+        "feature": "desc_len",
+        "importance": 1770.4
+      },
+      {
+        "feature": "desc_words",
+        "importance": 1505.2
+      },
+      {
+        "feature": "Age",
+        "importance": 1162.6
+      },
+      {
+        "feature": "Breed1",
+        "importance": 1051.0
+      },
+      {
+        "feature": "PhotoAmt",
+        "importance": 920.4
+      },
+      {
+        "feature": "State",
+        "importance": 662.4
+      },
+      {
+        "feature": "Breed2",
+        "importance": 549.4
+      },
+      {
+        "feature": "Color1",
+        "importance": 458.59999999999997
+      },
+      {
+        "feature": "Quantity",
+        "importance": 452.2
+      },
+      {
+        "feature": "Fee",
+        "importance": 448.8
+      }
+    ]
+  },
+  "pawpularity_uplift": {
+    "n_photos": 9912,
+    "rmse_baseline": 20.591,
+    "rmse_ridge": 20.5941,
+    "rmse_lgb": 20.6245,
+    "composition_effects": [
+      {
+        "flag": "Face",
+        "delta_pawpularity": 2.333
+      },
+      {
+        "flag": "Group",
+        "delta_pawpularity": 1.201
+      },
+      {
+        "flag": "Accessory",
+        "delta_pawpularity": 1.184
+      },
+      {
+        "flag": "Near",
+        "delta_pawpularity": 0.46
+      },
+      {
+        "flag": "Collage",
+        "delta_pawpularity": 0.376
+      },
+      {
+        "flag": "Human",
+        "delta_pawpularity": 0.355
+      },
+      {
+        "flag": "Occlusion",
+        "delta_pawpularity": -0.059
+      },
+      {
+        "flag": "Action",
+        "delta_pawpularity": -0.261
+      },
+      {
+        "flag": "Info",
+        "delta_pawpularity": -0.689
+      },
+      {
+        "flag": "Subject Focus",
+        "delta_pawpularity": -1.085
+      },
+      {
+        "flag": "Eyes",
+        "delta_pawpularity": -2.367
+      },
+      {
+        "flag": "Blur",
+        "delta_pawpularity": -3.612
+      }
+    ]
+  },
+  "anti_bot": {
+    "iso_forest_auc": 0.9943,
+    "lgb_auc": 0.9992,
+    "threshold": 0.4313,
+    "precision": 0.9799,
+    "recall": 0.9775,
+    "human_fpr": 0.005,
+    "recall_by_attack": {
+      "headless_jittered": 0.9717,
+      "non_pet_spam": 0.9783,
+      "rapid_script": 1.0,
+      "stealth_replay_farm": 0.96
+    }
+  },
+  "unit_economics_per_1k_mau": [
+    {
+      "architecture": "A_BannerAds_CloudVLM",
+      "monthly_cost_p50_usd": 75.16,
+      "gross_raised_p50_usd": 13.79,
+      "net_to_shelters_p10_usd": -113.16,
+      "net_to_shelters_p50_usd": -59.84,
+      "net_to_shelters_p90_usd": -36.05,
+      "margin_p50_pct": -474.3
+    },
+    {
+      "architecture": "B_BannerAds_BrowserONNX",
+      "monthly_cost_p50_usd": 0.23,
+      "gross_raised_p50_usd": 13.79,
+      "net_to_shelters_p10_usd": 4.98,
+      "net_to_shelters_p50_usd": 13.57,
+      "net_to_shelters_p90_usd": 30.36,
+      "margin_p50_pct": 98.5
+    },
+    {
+      "architecture": "C_PawSignal_CloudVLM",
+      "monthly_cost_p50_usd": 75.16,
+      "gross_raised_p50_usd": 234.4,
+      "net_to_shelters_p10_usd": 62.78,
+      "net_to_shelters_p50_usd": 153.68,
+      "net_to_shelters_p90_usd": 262.79,
+      "margin_p50_pct": 67.6
+    },
+    {
+      "architecture": "D_PawSignal_BrowserONNX (Ours)",
+      "monthly_cost_p50_usd": 0.23,
+      "gross_raised_p50_usd": 234.4,
+      "net_to_shelters_p10_usd": 161.03,
+      "net_to_shelters_p50_usd": 234.19,
+      "net_to_shelters_p90_usd": 338.13,
+      "margin_p50_pct": 99.9
+    }
+  ]
+}

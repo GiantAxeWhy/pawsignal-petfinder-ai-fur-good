@@ -1,0 +1,60 @@
+{
+  "backbone": "mobilenetv3_large_100",
+  "pretrained_offline": true,
+  "img_size": 224,
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "classes": [
+    "sad",
+    "angry",
+    "relaxed",
+    "happy"
+  ],
+  "temperature": 1.1307,
+  "dedup_stats": {
+    "raw_images": 6074,
+    "unique_clusters": 4899,
+    "near_dups_caught": 1175
+  },
+  "baseline_lgb": {
+    "accuracy": 0.4598,
+    "macro_f1": 0.4597
+  },
+  "oof_metrics": {
+    "accuracy": 0.7419,
+    "macro_f1": 0.742,
+    "log_loss": 0.7109,
+    "ece": 0.0285
+  },
+  "size_mb": {
+    "fp32": 16.037
+  },
+  "subgroup_source": {
+    "dog_emotion": 0.7072,
+    "pets_facial_expression": 0.8086
+  },
+  "failure_audit": {
+    "brightness": {
+      "VeryDark": 0.7638,
+      "Dark": 0.7325,
+      "Medium": 0.7438,
+      "Bright": 0.7333,
+      "VeryBright": 0.7358
+    },
+    "blur": {
+      "VeryBlurry": 0.7597,
+      "Blurry": 0.727,
+      "Normal": 0.7601,
+      "Sharp": 0.7374,
+      "VerySharp": 0.7251
+    }
+  }
+}

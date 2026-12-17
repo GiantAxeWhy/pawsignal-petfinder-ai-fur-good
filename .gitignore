@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+kaggle_kernels/
+artifacts_pulled/
+work_*/
+.env
+.env.*
+kaggle.json
+access_token
+node_modules/
+web/dist/

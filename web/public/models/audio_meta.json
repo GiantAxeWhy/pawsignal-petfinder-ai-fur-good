@@ -1,0 +1,123 @@
+{
+  "model_file": "audio_mood_fp32.onnx",
+  "params": 73606,
+  "size_mb": {
+    "fp32": 0.296
+  },
+  "dsp": {
+    "sr": 16000,
+    "duration_sec": 3.0,
+    "num_samples": 48000,
+    "n_fft": 512,
+    "win_length": 400,
+    "hop_length": 320,
+    "n_mels": 64,
+    "fmin": 50.0,
+    "fmax": 7600.0,
+    "log_scale": 10.0
+  },
+  "input_shape": [
+    1,
+    1,
+    64,
+    151
+  ],
+  "classes": {
+    "gate": [
+      "non_pet",
+      "cat",
+      "dog"
+    ],
+    "cat": [
+      "brushing_affection",
+      "waiting_for_food",
+      "isolation_stress"
+    ],
+    "dog": [
+      "begging_for_food",
+      "seeking_attention",
+      "playing",
+      "alerting_to_sounds",
+      "discomfort_shower",
+      "calm_rest"
+    ]
+  },
+  "temperatures": {
+    "gate": 1.334,
+    "cat": 1.791,
+    "dog": 1.2
+  },
+  "external_ood_esc50_pet_acc": 0.5875,
+  "subgroup_breed_acc": {
+    "EU": 0.5036,
+    "MC": 0.6329
+  },
+  "subgroup_sex_acc": {
+    "FI": 0.48,
+    "FN": 0.5855,
+    "MI": 0.6667,
+    "MN": 0.506
+  },
+  "cv_metrics": {
+    "logreg_baseline": {
+      "gate": {
+        "macro_f1": 0.9602,
+        "accuracy": 0.9678,
+        "log_loss": 0.1024,
+        "ece": 0.0104
+      },
+      "cat": {
+        "macro_f1": 0.4712,
+        "accuracy": 0.5093,
+        "log_loss": 1.5317,
+        "ece": 0.2844
+      }
+    },
+    "lgb_baseline": {
+      "gate": {
+        "macro_f1": 0.98,
+        "accuracy": 0.9842,
+        "log_loss": 0.0723,
+        "ece": 0.0117
+      },
+      "cat": {
+        "macro_f1": 0.4947,
+        "accuracy": 0.5673,
+        "log_loss": 1.7961,
+        "ece": 0.3165
+      }
+    },
+    "edge_cnn": {
+      "gate_raw": {
+        "macro_f1": 0.918,
+        "accuracy": 0.9299,
+        "log_loss": 0.2178,
+        "ece": 0.027
+      },
+      "cat_raw": {
+        "macro_f1": 0.5214,
+        "accuracy": 0.559,
+        "log_loss": 1.0054,
+        "ece": 0.0974
+      },
+      "cat_cnn_lgb_blend": {
+        "macro_f1": 0.5204,
+        "accuracy": 0.588,
+        "log_loss": 0.9834,
+        "ece": 0.1189
+      },
+      "gate_cal": {
+        "macro_f1": 0.918,
+        "accuracy": 0.9299,
+        "log_loss": 0.2059,
+        "ece": 0.0151
+      },
+      "cat_cal": {
+        "macro_f1": 0.5214,
+        "accuracy": 0.559,
+        "log_loss": 0.949,
+        "ece": 0.0426
+      }
+    }
+  }
+}

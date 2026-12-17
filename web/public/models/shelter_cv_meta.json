@@ -1,0 +1,31 @@
+{
+  "backbone": "mobilenetv3_large_100",
+  "emb_dim": 1280,
+  "img_size": 224,
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "species_classes": [
+    "cat",
+    "dog"
+  ],
+  "n_pawpularity_photos": 5000,
+  "n_species_photos": 3000,
+  "baseline_mean_rmse": 20.6597,
+  "cv_pawpularity_rmse": 18.7619,
+  "cv_pawpularity_gain": 1.8978,
+  "ridge_alpha": 10.0,
+  "cv_species_acc": 0.9783,
+  "cv_species_macro_f1": 0.9781,
+  "cv_species_auc": 0.9977,
+  "size_mb": {
+    "fp32": 16.037
+  }
+}
